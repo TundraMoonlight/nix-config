@@ -1,0 +1,29 @@
+format = """
+┌ $username@$hostname
+└ $directory $character"""
+
+[character]
+success_symbol = "[▪](fg:#E87536)"
+error_symbol = "[▪](fg:#D47770)"
+vimcmd_symbol = "[▪](fg:#E87536)"
+
+[directory]
+format = "$path$read_only"
+style = "fg:text"
+read_only = " "
+truncation_length = 5
+truncate_to_repo = false
+truncation_symbol = "…/"
+
+[username]
+format = "$user"
+show_always = true
+
+[hostname]
+format = "$hostname"
+ssh_only = false
+trim_at = "."
+disabled = false
+
+[os]
+disabled = true

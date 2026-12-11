@@ -1,0 +1,3 @@
+{ ... }: {
+    programs.rmpc.enable = true;
+}

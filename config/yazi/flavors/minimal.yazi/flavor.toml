@@ -1,0 +1,46 @@
+[mgr]
+cwd = { fg = "#E0E0E0" }
+hovered = { fg = "#171717", bg = "#E87536" }
+preview_hovered = { fg = "#E0E0E0" }
+
+border_symbol = " "
+border_style = { fg = "#303030" }
+
+[status]
+separator_open = " "
+separator_close = " "
+separator_style = { fg = "#454545", bg = "#171717" }
+
+[mode]
+normal_main = { fg = "#171717", bg = "#E87536" }
+normal_alt = { fg = "#858585", bg = "#171717" }
+select_main = { fg = "#171717", bg = "#A3AA98" }
+select_alt = { fg = "#626262", bg = "#171717" }
+
+[indicator]
+parent = { fg = "#E0E0E0" }
+current = { fg = "#171717", bg = "#E87536" }
+padding = { open = " ", close = " " }
+
+[preview]
+tab = { fg = "#858585", underline = false }
+
+[padding]
+open = " "
+close = " "
+
+[filetype]
+rules = [
+    { url = "*/", fg = "#AFAFAF" },
+    { url = "*", fg = "#C4C4C4" }
+]
+
+[icon]
+files = []
+globs = []
+dirs = []
+exts = []
+conds = [
+    { if = "dir", text = " " },
+    { if = "!dir", text = " " }
+]

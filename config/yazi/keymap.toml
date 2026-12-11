@@ -1,0 +1,26 @@
+
+[[mgr.prepend_keymap]]
+on = ["g", "h"]
+run = "cd ~"
+desc = "Go home"
+
+[[mgr.prepend_keymap]]
+on = ["g", "c"]
+run = "cd ~/.config"
+desc = "Go to config"
+
+[[mgr.prepend_keymap]]
+on = ["g", "d"]
+run = "cd ~/Downloads"
+desc = "Go to downloads"
+
+[[mgr.prepend_keymap]]
+on = ["<C-n>"]
+run = "create"
+desc = "Create file"
+
+[[mgr.prepend_keymap]]
+on = ["<C-r>"]
+run = "rename --cursor=before_ext"
+desc = "Rename file"
+

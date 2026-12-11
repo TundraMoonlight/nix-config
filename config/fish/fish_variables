@@ -1,0 +1,4 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export SUDO_PROMPT:\x5cn\x1b\x5b38\x3b2\x3b232\x3b117\x3b54\x3b1m\u00b7\x1b\x5bm\x20sudo\x20password\x3a\x20
+SETUVAR fish_user_paths:/home/tundra/\x2econfig/spicetify\x1e/home/tundra/\x2elocal/bin

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "separator": " "
+  },
+  "modules": [
+    "break",
+    {
+      "type": "title"
+    },
+    "break",
+    {
+      "format": "{name}       {#red}{#} {version}",
+      "key": "󱄅 ",
+      "keyColor": "red",
+      "type": "os"
+    },
+    {
+      "format": "{sysname}       {#red}{#} {release} ",
+      "key": " ",
+      "keyColor": "red",
+      "type": "kernel"
+    },
+    {
+      "format": "Packages    {#red}{#} {nix-all}",
+      "key": " ",
+      "keyColor": "red",
+      "type": "packages"
+    },
+    {
+      "format": "{pretty-name}     {#red}{#} {version}",
+      "key": "󱂬 ",
+      "keyColor": "red",
+      "type": "wm"
+    },
+    {
+      "format": "{pretty-name}        {#red}{#} {version}",
+      "key": " ",
+      "keyColor": "red",
+      "type": "shell"
+    },
+    "break",
+    {
+      "symbol": "circle",
+      "type": "colors"
+    }
+  ]
+}

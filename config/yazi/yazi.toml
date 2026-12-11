@@ -1,0 +1,42 @@
+
+[mgr]
+ratio = [1, 3, 4]
+sort_by = "natural"
+sort_sensitive = false
+sort_dir_first = true
+linemode = "none"
+show_hidden = false
+show_symlink = false 
+scrolloff = 5
+mouse = true
+title_format = "Yazi — {cwd}"
+
+[preview]
+wrap = "yes"
+tab_size = 2
+max_width = 1000
+max_height = 1000
+cache_dir = ""
+
+[opener]
+edit = [
+    { run = "nvim %s", block = true },
+]
+open = [
+    { run = "nvim %s", block = true },
+]
+
+[input]
+cursor_blink = false
+
+[select]
+open_origin = "hover"
+
+[tasks]
+micro_workers = 5
+macro_workers = 10
+bizarre_retry = 5
+image_alloc = 536870912
+image_bound = [0, 0]
+suppress_preload = false
+

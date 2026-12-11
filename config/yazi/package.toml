@@ -1,0 +1,17 @@
+[[plugin.deps]]
+use = "imsi32/yatline"
+rev = "dc44b73"
+hash = "fa488655544e367e5439a9748d28519e"
+
+[[plugin.deps]]
+use = "Ape/simple-status"
+rev = "d0da104"
+hash = "68603fdd1dcaf415227e2c77a9317947"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:no-status"
+rev = "1ef5fe0"
+hash = "3e023d31f29201efdac2a6ae35fedb78"
+
+[flavor]
+deps = []
