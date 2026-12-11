@@ -1,4 +1,4 @@
-{ ... }: {
+{...}: {
     security.polkit.enable = true;
 
     imports = [
@@ -7,5 +7,6 @@
         ./sudo.nix
         ./kernel.nix
         ./swap.nix
+        ./packages.nix
     ];
 }

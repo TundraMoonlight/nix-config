@@ -10,7 +10,6 @@
 
         ./modules/programs/default.nix
         ./modules/services/default.nix
-        ./modules/wayland/default.nix
 
         ./modules/gtk.nix
         ./modules/qt.nix
